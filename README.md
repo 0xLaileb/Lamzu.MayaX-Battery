@@ -233,7 +233,7 @@ The package and its SHA-256 checksum are written to `artifacts/release/`. The sc
 | `tools/` | Release packaging, screenshot refresh and app icon build. |
 | `docs/` | Screenshots, [how it works](docs/how-it-works.md), the [HID protocol note](docs/protocol.md), [diagnostics](docs/diagnostics.md) and the [agent prompt](docs/agent-adaptation-prompt.md). |
 | `.github/workflows/` | Continuous integration and the tag-triggered draft release. |
-| `AGENTS.md`, `CLAUDE.md`, `.codex/`, `.claude/` | Project guidance and focused procedures for coding assistants. |
+| `AGENTS.md`, `.codex/` | Project guidance and focused procedures for coding assistants. |
 
 ## Contributing
 
