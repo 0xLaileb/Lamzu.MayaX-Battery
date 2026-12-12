@@ -1,6 +1,6 @@
 ---
 name: maya-release-check
-description: Validate MayaX-Battery Windows CI, single-file ZIP contents and tag-triggered draft releases without authorizing publication.
+description: "Verify MayaX-Battery CI, Windows ZIP packaging and draft release contents. Publication requires separate authority."
 ---
 
 # MayaX-Battery release checks

@@ -40,7 +40,7 @@ dotnet build src/MayaX-Battery.csproj -c Release
 dotnet run --project tests/Checks.csproj -c Release
 ```
 
-If the environment already uses RTK, `rtk dotnet build` is acceptable. Recover complete diagnostics after a wrapper error or truncated result. Do not install RTK or change its settings for this project.
+Run the build and console checks natively. Restore complete logs when results are incomplete. Codex-only changes need TOML, role, skill and link validation without HID, startup, UI or packaging operations.
 
 For packaging changes, run `./tools/Build-Release.ps1 -Version 0.0.0-dev`. For UI changes, generate and inspect both languages at normal and enlarged scale. `dotnet test` does not run this project's console checks. Never claim hardware or interactive validation from a screenshot alone.
 
@@ -61,7 +61,7 @@ Read only the procedure needed for the task:
 
 These paths are explicit project instructions, not implicit Markdown imports. Open the matching file before following it. They also work with agents that do not automatically discover skills.
 
-Optional project roles live in `.codex/agents/`. Assign disjoint files to implementation and documentation workers. Reviewers remain read-only. Serialize builds, tests, previews and device access. The primary agent owns integration and final verification; delegate only when it improves the task.
+Use `gpt-6.3-astra` High for independent review and `gpt-6.2-sol` for implementation and documentation. These are the only Codex models. General subagents use Sol High. Optional roles live in `.codex/agents/`. Assign disjoint files to implementation and documentation workers. Reviewers remain read-only. Serialize builds, tests, previews and device access. The primary agent owns integration and final verification; delegate only when it improves the task.
 
 ## Owner deployment
 

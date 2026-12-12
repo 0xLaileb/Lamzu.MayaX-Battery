@@ -1,6 +1,6 @@
 ---
 name: maya-ui-check
-description: Verify MayaX-Battery language switching, settings behavior, WPF layouts, tray menus and documentation previews after UI changes.
+description: "Check bilingual MayaX-Battery UI, tray menu alignment, previews and screenshots without contacting a device or changing user settings."
 ---
 
 # MayaX-Battery UI checks
