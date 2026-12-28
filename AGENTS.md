@@ -15,7 +15,7 @@ MayaX-Battery is a Windows utility for the LAMZU Maya X. The GitHub repository i
 - `src/Autostart.cs`: the per-user "Start with Windows" entry.
 - `src/RuntimeEstimate.cs`: observation history and runtime estimate.
 - `tests/Program.cs`: executable regression checks, not an xUnit or NUnit project.
-- `tools/Build-Release.ps1`: self-contained, single-file Windows x64 package and smoke check.
+- `tools/Build-Release.ps1`: self-contained Windows x64 package with native DLLs beside the EXE and a smoke check with Temp extraction blocked.
 - `.github/workflows/`: CI and tag-triggered draft releases.
 
 Read the relevant files and current diff before changing them. Keep unrelated edits intact. Do not reorganize the project as a side effect of a small task.

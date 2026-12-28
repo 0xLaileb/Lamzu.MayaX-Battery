@@ -23,6 +23,8 @@ A small Windows tray app that shows the battery level of the [LAMZU Maya X](http
 2. Run `MayaX-Battery.exe`. The details window opens and the battery percentage appears in the notification area.
 3. Right-click the tray icon and turn on **Start with Windows** if you want the indicator after every sign-in.
 
+Keep all five DLLs beside `MayaX-Battery.exe`. The app uses these local libraries when you open the window, even if a cleaner has emptied `%TEMP%\.net`. To update, choose **Exit** in the tray menu. Open the versioned folder inside the ZIP and copy all its files into the folder containing your existing `MayaX-Battery.exe`. Replace existing files so your shortcuts still work.
+
 No installer and no separate .NET runtime are needed. To remove the app, turn off **Start with Windows**, choose **Exit**, and delete the folder.
 
 > [!TIP]
@@ -54,7 +56,7 @@ No installer and no separate .NET runtime are needed. To remove the app, turn of
 | English and Russian | Switch with the flag buttons in the window or from the tray menu. The choice applies immediately and is saved. The first launch follows the Windows display language when it is Russian; otherwise it uses English. |
 | Local data only | History and the language preference stay under `%LOCALAPPDATA%\MayaX-Battery`. Nothing is uploaded. Data from the older `%LOCALAPPDATA%\MouseBattery` folder is copied when needed; the originals are preserved. |
 | Diagnostics | Saves a local ZIP with relevant HID metadata, candidate selection reasons and recent polling events. Collection sends no vendor commands. |
-| Standalone app | A self-contained, single-file Windows x64 executable. |
+| Standalone app | A portable Windows x64 folder with the .NET runtime included. |
 
 The project targets the LAMZU Maya X. A battery reading was checked on this model on September 3, 2026. Compatibility with other devices has not been established.
 
@@ -222,7 +224,7 @@ The checks run as a console program, not through `dotnet test`. They cover respo
 .\tools\Build-Release.ps1 -Version 0.0.0-dev
 ```
 
-The package and its SHA-256 checksum are written to `artifacts/release/`. The script also smoke-checks the published executable through its preview modes. GitHub Actions runs the same build, checks and packaging on every push to `main` and on pull requests.
+The package and its SHA-256 checksum are written to `artifacts/release/`. The script runs the icon, window and menu previews with `%TEMP%\.net` blocked in an isolated test directory. GitHub Actions runs the same build, checks and packaging on every push to `main` and on pull requests.
 
 ## Project structure
 

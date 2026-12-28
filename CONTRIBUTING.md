@@ -13,7 +13,7 @@ dotnet run --project tests/Checks.csproj -c Release
 
 The checks run as a console program. This project does not use `dotnet test`. They must not contact HID devices, change the startup entry or touch data under `%LOCALAPPDATA%\MayaX-Battery`; use disposable files under the temp directory.
 
-To package and smoke-check the single-file executable:
+Run the packaging check to verify the native DLLs and render all three previews with `%TEMP%\.net` blocked.
 
 ```powershell
 .\tools\Build-Release.ps1 -Version 0.0.0-dev
